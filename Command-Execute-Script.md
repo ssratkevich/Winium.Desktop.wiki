@@ -1,5 +1,4 @@
-#Supported scripts
-----------
+# Supported scripts
 
 ## Simulate input
 Script starting with "input:" prefix supports following commands:
